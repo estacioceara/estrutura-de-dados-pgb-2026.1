@@ -1,0 +1,65 @@
+<h1>Aula 03 - Frutinhas</h1>
+
+<div id="conteudo"></div>
+
+<script>
+
+let frutas = [
+    "Uva",
+    "Banana",
+    "Abacaxi",
+    "Tangerina",
+    "Murici",
+    "Goiaba",
+    "Manga"
+];
+
+conteudo.innerHTML = `<ul>` +
+    frutas
+        .map(cada => `<li>${cada}</li>`)
+        .join('')
+    + '</ul>';
+
+    // FORMA 01 - vetor
+    /*
+    for (let p = 0; p < frutas.length; p++) {
+        conteudo.innerHTML += `
+            <li>${frutas[p]}</li>
+        `;
+    }
+    */
+
+    // FORMA 02 - lista encadeada*
+    /*
+    for (let cadaFruta in frutas) {
+        conteudo.innerHTML += `
+            <li>${frutas[cadaFruta]}</li>
+        `;
+    }
+    */
+
+    // FORMA 03 - programação funcional
+    /*
+    frutas.forEach(nomeDaFruta => {
+        conteudo.innerHTML += `
+            <li>${nomeDaFruta}</li>
+        `;
+    });
+    */
+
+    // FORMA 04 - forma final
+/*
+conteudo.innerHTML = '<ul>';
+
+conteudo.innerHTML += frutas
+                        .map(cada => `<li>${cada}</li>`)
+                        .join('')
+
+conteudo.innerHTML += '</ul>';
+*/
+</script>
+
+
+
+
+
